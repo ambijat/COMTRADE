@@ -9,3 +9,17 @@ secrets/
 comtrade_panel_output/raw/
 
 reference/HSag6_partner.csv
+
+# editor / notebook state
+.idea/
+.ipynb_checkpoints/
+
+# large data (kept on disk, not in git)
+ontology/comtrade7.zip
+reference/HSag4_partner.csv
+saarc_agri_trade/raw/
+saarc_agri_trade/raw_all_rows.csv
+saarc_agri_trade/long_panel.csv
+
+# scratch
+_sankey_zoom_check.html

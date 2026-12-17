@@ -1,0 +1,184 @@
+{
+  "corpus": "networkD3 diagram families",
+  "page": "https://www.geeksforgeeks.org/r-language/networkd3-package-in-r/",
+  "package": "networkD3 (R)",
+  "ingested_by": "ingest_networks.py",
+  "renderer": "networks.R",
+  "upstream": {
+    "energy": {
+      "url": "https://cdn.jsdelivr.net/gh/christophergandrud/networkD3@master/JSONdata/energy.json",
+      "sha256": "9c4bd49becc7e895ffe83ed7e37b6dc1da408d3fbcfb6312983abdba6b8c82d2",
+      "origin": "downloaded 4074 bytes from https://cdn.jsdelivr.net/gh/christophergandrud/networkD3@master/JSONdata/energy.json"
+    },
+    "flare": {
+      "url": "https://cdn.jsdelivr.net/gh/christophergandrud/networkD3@master/JSONdata/flare.json",
+      "sha256": "9bb52a7d3a6dd3ce4afae3d2acfff998d1a7fd12cdd170b7f490163a808125d2",
+      "origin": "downloaded 11414 bytes from https://cdn.jsdelivr.net/gh/christophergandrud/networkD3@master/JSONdata/flare.json"
+    },
+    "miserables": {
+      "url": "https://cdn.jsdelivr.net/gh/christophergandrud/networkD3@master/JSONdata/miserables.json",
+      "sha256": "5f3354b8ed46c0eed9756208071603945914c59db92df1a19d5e4e1cb30a4248",
+      "origin": "downloaded 11876 bytes from https://cdn.jsdelivr.net/gh/christophergandrud/networkD3@master/JSONdata/miserables.json"
+    }
+  },
+  "families": [
+    {
+      "id": "simple",
+      "title": "Simple Network",
+      "function": "simpleNetwork",
+      "input_shape": "data.frame(source, target[, value])",
+      "htmlwidget": true,
+      "section": "https://www.geeksforgeeks.org/r-language/networkd3-package-in-r/#simple-network",
+      "files": [
+        "data/simple_network_edges.csv"
+      ],
+      "columns": {
+        "source": "character",
+        "target": "character"
+      },
+      "metrics": {
+        "edges": 9,
+        "nodes": 10
+      }
+    },
+    {
+      "id": "force",
+      "title": "Force Network",
+      "function": "forceNetwork",
+      "input_shape": "Links(source,target,value) + Nodes(name,group,size)",
+      "htmlwidget": true,
+      "section": "https://www.geeksforgeeks.org/r-language/networkd3-package-in-r/#force-network",
+      "files": [
+        "data/force_links.csv",
+        "data/force_nodes.csv"
+      ],
+      "columns": {
+        "links": [
+          "source (0-based)",
+          "target (0-based)",
+          "value"
+        ],
+        "nodes": [
+          "id",
+          "name",
+          "group",
+          "size=degree(d)]"
+        ]
+      },
+      "metrics": {
+        "nodes": 77,
+        "links": 254,
+        "groups": 11,
+        "isolated_nodes": 0
+      },
+      "note": "size is computed as node degree at ingest time; source JSON has no size column",
+      "index_of_first": 0
+    },
+    {
+      "id": "sankey",
+      "title": "Sankey Network",
+      "function": "sankeyNetwork",
+      "input_shape": "Links(source,target,value) + Nodes(name[,group])",
+      "htmlwidget": true,
+      "section": "https://www.geeksforgeeks.org/r-language/networkd3-package-in-r/#sankey-network",
+      "files": [
+        "data/sankey_links.csv",
+        "data/sankey_nodes.csv"
+      ],
+      "columns": {
+        "links": [
+          "source (0-based)",
+          "target (0-based)",
+          "value",
+          "energy_type"
+        ],
+        "nodes": [
+          "id",
+          "name"
+        ]
+      },
+      "metrics": {
+        "nodes": 48,
+        "links": 68,
+        "total_flow": 7856.428,
+        "link_groups": 25
+      }
+    },
+    {
+      "id": "radial",
+      "title": "Radial Network",
+      "function": "radialNetwork",
+      "input_shape": "nested list/tree (name, children, size)",
+      "htmlwidget": true,
+      "section": "https://www.geeksforgeeks.org/r-language/networkd3-package-in-r/#radial-network",
+      "files": [
+        "data/raw/flare.json",
+        "data/radial_nodes.csv",
+        "data/radial_links.csv"
+      ],
+      "columns": {
+        "nodes": [
+          "id",
+          "name",
+          "parent (-1 = root)",
+          "depth",
+          "size"
+        ],
+        "links": [
+          "source",
+          "target"
+        ]
+      },
+      "metrics": {
+        "nodes": 252,
+        "links": 251,
+        "max_depth": 4,
+        "leaves": 220
+      }
+    },
+    {
+      "id": "dendro",
+      "title": "Dendro Network",
+      "function": "dendroNetwork",
+      "input_shape": "hclust object (from a distance matrix)",
+      "htmlwidget": true,
+      "section": "https://www.geeksforgeeks.org/r-language/networkd3-package-in-r/#dendro-network",
+      "files": [
+        "data/dendro_usarrests.csv"
+      ],
+      "columns": {
+        "matrix": [
+          "Murder",
+          "Assault",
+          "UrbanPop",
+          "Rape"
+        ],
+        "rows": "US state names"
+      },
+      "metrics": {
+        "observations": 50,
+        "variables": 4,
+        "clustering": "hclust(dist(.), method='ave') -> cutree(k=3)"
+      }
+    },
+    {
+      "id": "chord",
+      "title": "Chord Network",
+      "function": "chordNetwork",
+      "input_shape": "square numeric matrix (n x n)",
+      "htmlwidget": true,
+      "section": "https://www.geeksforgeeks.org/r-language/networkd3-package-in-r/#chord-network",
+      "files": [
+        "data/chord_matrix.csv"
+      ],
+      "columns": {
+        "origin": "label",
+        "cells": "integer counts"
+      },
+      "metrics": {
+        "groups": 4,
+        "total_weight": 100000
+      }
+    }
+  ]
+}

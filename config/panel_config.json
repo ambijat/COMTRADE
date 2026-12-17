@@ -1,9 +1,12 @@
 {
-  "reporter_code": "699",
-  "reporter_name": "India",
+  "reporter_code": "50",
+  "reporter_name": "Bangladesh",
   "years": [
-    2009,
-    2010
+    2015,
+    2016,
+    2017,
+    2018,
+    2019
   ],
   "classification": "HS",
   "frequency": "A",
@@ -13,9 +16,18 @@
   ],
   "partner_code": "all",
   "commodity_codes": [
-    "03",
+    "04",
     "07",
-    "11"
+    "08",
+    "09",
+    "10",
+    "17",
+    "27",
+    "30",
+    "31",
+    "40",
+    "52",
+    "84"
   ],
   "max_codes_per_batch": 20
 }

@@ -117,3 +117,36 @@ Place screenshots at these paths to populate the poster gallery:
 If GitHub Pages is enabled for this repository, this poster can serve as the public project homepage.
 
 - Suggested URL after enabling Pages: `https://ambijat.github.io/COMTRADE/`
+
+## Data refresh and processing efficiency (2026-10-28)
+The India panel now runs to **2025** (was 2018), pulled with two new scripts:
+
+```bash
+python3 comtrade_update.py --start 2019 --end 2025   # incremental REST pull
+python3 build_india_panel.py --dense                 # merge + metrics
+```
+
+`comtrade_update.py` bypasses `comtradeapicall` (the venv is broken and PEP 668
+blocks a system install) and talks to the REST API directly — batched codes,
+429 backoff, 100 000-record cap guard, manifest-based skip of unchanged years.
+`build_india_panel.py` merges historical + new rows into a sparse typed panel
+and keeps the zero-filled grid behind `--dense`.
+
+Measurements and recommendations: `docs/PROCESSING_EFFICIENCY_2026-10-28.md`
+(sparse 1.33 MB vs dense 33.5 MB for *fewer* years; dense grid is 78 % zeros).
+
+## Trade Sankeys and the R MCP server (2026-10-28)
+India's export and import flows have been visualised as networkD3 Sankeys built
+from `comtrade_panel_output/processed/699_uniform_long_panel.csv`:
+- exports: `India (exporter) -> commodity -> partner`
+- imports: `partner -> commodity -> India (importer)` (the horizontal mirror)
+
+The scripts are deliberately kept **out of this repo**, in the R project:
+
+- `/run/media/ambijat/DATAWORLD/R7/comtrade_sankey/` — run `sankey_india_export.R`
+  or `sankey_india_import.R`; see its `README.md` for flags and outputs.
+
+Full write-up — panel findings (the `World` aggregate double count, code leading
+zeros, thin `india_*` panels), the R MCP setup, and the rendering notes — is in:
+
+- `ontology/SESSION_SANKEY_AND_MCPTOOLS_2026-10-28.md`

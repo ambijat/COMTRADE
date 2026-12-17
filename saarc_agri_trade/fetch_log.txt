@@ -1,0 +1,168 @@
+[1/144] Afghanistan 2015 import: 267 rows
+[2/144] Afghanistan 2015 export: 124 rows
+[3/144] Afghanistan 2016 import: 302 rows
+[4/144] Afghanistan 2016 export: 134 rows
+[5/144] Afghanistan 2017 import: 372 rows
+[6/144] Afghanistan 2017 export: 201 rows
+[7/144] Afghanistan 2018 import: 404 rows
+[8/144] Afghanistan 2018 export: 215 rows
+[9/144] Afghanistan 2019 import: 456 rows
+[10/144] Afghanistan 2019 export: 250 rows
+[11/144] Afghanistan 2020 import: 0 rows
+[12/144] Afghanistan 2020 export: 0 rows
+[13/144] Afghanistan 2021 import: 0 rows
+[14/144] Afghanistan 2021 export: 0 rows
+[15/144] Afghanistan 2022 import: 0 rows
+[16/144] Afghanistan 2022 export: 0 rows
+[17/144] Afghanistan 2023 import: 0 rows
+[18/144] Afghanistan 2023 export: 0 rows
+[19/144] Bangladesh 2015 import: 855 rows
+[20/144] Bangladesh 2015 export: 720 rows
+[21/144] Bangladesh 2016 import: 1066 rows
+[22/144] Bangladesh 2016 export: 734 rows
+[23/144] Bangladesh 2017 import: 1118 rows
+[24/144] Bangladesh 2017 export: 731 rows
+[25/144] Bangladesh 2018 import: 1071 rows
+[26/144] Bangladesh 2018 export: 801 rows
+[27/144] Bangladesh 2019 import: 0 rows
+[28/144] Bangladesh 2019 export: 0 rows
+[29/144] Bangladesh 2020 import: 0 rows
+[30/144] Bangladesh 2020 export: 0 rows
+[31/144] Bangladesh 2021 import: 0 rows
+[32/144] Bangladesh 2021 export: 0 rows
+[33/144] Bangladesh 2022 import: 0 rows
+[34/144] Bangladesh 2022 export: 0 rows
+[35/144] Bangladesh 2023 import: 0 rows
+[36/144] Bangladesh 2023 export: 0 rows
+[37/144] Bhutan 2015 import: 0 rows
+[38/144] Bhutan 2015 export: 0 rows
+[39/144] Bhutan 2016 import: 220 rows
+[40/144] Bhutan 2016 export: 97 rows
+[41/144] Bhutan 2017 import: 222 rows
+[42/144] Bhutan 2017 export: 91 rows
+[43/144] Bhutan 2018 import: 250 rows
+[44/144] Bhutan 2018 export: 98 rows
+[45/144] Bhutan 2019 import: 212 rows
+[46/144] Bhutan 2019 export: 103 rows
+[47/144] Bhutan 2020 import: 160 rows
+[48/144] Bhutan 2020 export: 92 rows
+[49/144] Bhutan 2021 import: 0 rows
+[50/144] Bhutan 2021 export: 0 rows
+[51/144] Bhutan 2022 import: 224 rows
+[52/144] Bhutan 2022 export: 88 rows
+[53/144] Bhutan 2023 import: 237 rows
+[54/144] Bhutan 2023 export: 110 rows
+[55/144] India 2015 import: 1174 rows
+[56/144] India 2015 export: 3007 rows
+[57/144] India 2016 import: 1230 rows
+[58/144] India 2016 export: 3032 rows
+[59/144] India 2017 import: 1292 rows
+[60/144] India 2017 export: 3070 rows
+[61/144] India 2018 import: 1344 rows
+[62/144] India 2018 export: 3243 rows
+[63/144] India 2019 import: 1446 rows
+[64/144] India 2019 export: 3208 rows
+[65/144] India 2020 import: 1390 rows
+[66/144] India 2020 export: 3162 rows
+[67/144] India 2021 import: 1374 rows
+[68/144] India 2021 export: 3213 rows
+[69/144] India 2022 import: 1365 rows
+[70/144] India 2022 export: 3147 rows
+[71/144] India 2023 import: 1329 rows
+[72/144] India 2023 export: 3316 rows
+[73/144] Maldives 2015 import: 789 rows
+[74/144] Maldives 2015 export: 58 rows
+[75/144] Maldives 2016 import: 917 rows
+[76/144] Maldives 2016 export: 59 rows
+[77/144] Maldives 2017 import: 792 rows
+[78/144] Maldives 2017 export: 64 rows
+[79/144] Maldives 2018 import: 852 rows
+[80/144] Maldives 2018 export: 64 rows
+[81/144] Maldives 2019 import: 963 rows
+[82/144] Maldives 2019 export: 67 rows
+[83/144] Maldives 2020 import: 917 rows
+[84/144] Maldives 2020 export: 103 rows
+[85/144] Maldives 2021 import: 1016 rows
+[86/144] Maldives 2021 export: 141 rows
+[87/144] Maldives 2022 import: 1822 rows
+[88/144] Maldives 2022 export: 105 rows
+[89/144] Maldives 2023 import: 950 rows
+[90/144] Maldives 2023 export: 86 rows
+[91/144] Nepal 2015 import: 549 rows
+[92/144] Nepal 2015 export: 223 rows
+[93/144] Nepal 2016 import: 612 rows
+[94/144] Nepal 2016 export: 263 rows
+[95/144] Nepal 2017 import: 626 rows
+[96/144] Nepal 2017 export: 259 rows
+[97/144] Nepal 2018 import: 670 rows
+[98/144] Nepal 2018 export: 265 rows
+[99/144] Nepal 2019 import: 712 rows
+[100/144] Nepal 2019 export: 258 rows
+[101/144] Nepal 2020 import: 768 rows
+[102/144] Nepal 2020 export: 250 rows
+[103/144] Nepal 2021 import: 821 rows
+[104/144] Nepal 2021 export: 275 rows
+[105/144] Nepal 2022 import: 774 rows
+[106/144] Nepal 2022 export: 290 rows
+[107/144] Nepal 2023 import: 0 rows
+[108/144] Nepal 2023 export: 0 rows
+[109/144] Pakistan 2015 import: 1037 rows
+[110/144] Pakistan 2015 export: 1250 rows
+[111/144] Pakistan 2016 import: 1082 rows
+[112/144] Pakistan 2016 export: 1240 rows
+[113/144] Pakistan 2017 import: 1100 rows
+[114/144] Pakistan 2017 export: 1256 rows
+[115/144] Pakistan 2018 import: 1042 rows
+[116/144] Pakistan 2018 export: 1266 rows
+[117/144] Pakistan 2019 import: 939 rows
+[118/144] Pakistan 2019 export: 1305 rows
+[119/144] Pakistan 2020 import: 840 rows
+[120/144] Pakistan 2020 export: 1286 rows
+[121/144] Pakistan 2021 import: 933 rows
+[122/144] Pakistan 2021 export: 1319 rows
+[123/144] Pakistan 2022 import: 875 rows
+[124/144] Pakistan 2022 export: 1336 rows
+[125/144] Pakistan 2023 import: 804 rows
+[126/144] Pakistan 2023 export: 1346 rows
+[127/144] Sri Lanka 2015 import: 934 rows
+[128/144] Sri Lanka 2015 export: 1355 rows
+[129/144] Sri Lanka 2016 import: 1083 rows
+[130/144] Sri Lanka 2016 export: 1404 rows
+[131/144] Sri Lanka 2017 import: 1079 rows
+[132/144] Sri Lanka 2017 export: 1439 rows
+[133/144] Sri Lanka 2018 import: 0 rows
+[134/144] Sri Lanka 2018 export: 0 rows
+[135/144] Sri Lanka 2019 import: 1090 rows
+[136/144] Sri Lanka 2019 export: 1486 rows
+[137/144] Sri Lanka 2020 import: 1107 rows
+[138/144] Sri Lanka 2020 export: 1437 rows
+[139/144] Sri Lanka 2021 import: 1166 rows
+[140/144] Sri Lanka 2021 export: 1459 rows
+[141/144] Sri Lanka 2022 import: 1118 rows
+[142/144] Sri Lanka 2022 export: 1460 rows
+[143/144] Sri Lanka 2023 import: 1110 rows
+[144/144] Sri Lanka 2023 export: 1482 rows
+
+=== DONE ===
+Raw rows: 110212
+Long panel rows: 110212
+Summary saved to: /media/ambijat/SOPRANO2/GPT_workflow/COMTRADE/saarc_agri_trade
+ year   flow  intra_saarc  total_all_partners  intra_share_pct
+ 2015 export 4.642421e+09        8.136199e+10            5.706
+ 2015 import 5.109949e+09        8.065066e+10            6.336
+ 2016 export 3.930762e+09        7.841058e+10            5.013
+ 2016 import 4.506314e+09        8.527096e+10            5.285
+ 2017 export 5.078028e+09        9.111390e+10            5.573
+ 2017 import 6.492778e+09        1.052714e+11            6.168
+ 2018 export 5.211578e+09        8.653539e+10            6.022
+ 2018 import 5.875096e+09        8.326358e+10            7.056
+ 2019 export 4.833724e+09        8.856237e+10            5.458
+ 2019 import 4.610686e+09        6.461761e+10            7.135
+ 2020 export 4.858994e+09        8.897394e+10            5.461
+ 2020 import 3.946419e+09        6.563981e+10            6.012
+ 2021 export 8.603961e+09        1.124450e+11            7.652
+ 2021 import 5.371850e+09        9.051304e+10            5.935
+ 2022 export 7.963446e+09        1.238372e+11            6.431
+ 2022 import 4.725242e+09        9.934042e+10            4.757
+ 2023 export 5.828455e+09        1.183822e+11            4.923
+ 2023 import 3.269298e+09        8.662446e+10            3.774

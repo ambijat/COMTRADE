@@ -1,0 +1,21 @@
+networkD3 ingest report
+============================================================
+page: https://www.geeksforgeeks.org/r-language/networkd3-package-in-r/
+
+simple   simpleNetwork   edges=9, nodes=10
+         files: data/simple_network_edges.csv
+force    forceNetwork    nodes=77, links=254, groups=11, isolated_nodes=0
+         files: data/force_links.csv, data/force_nodes.csv
+sankey   sankeyNetwork   nodes=48, links=68, total_flow=7856.428, link_groups=25
+         files: data/sankey_links.csv, data/sankey_nodes.csv
+radial   radialNetwork   nodes=252, links=251, max_depth=4, leaves=220
+         files: data/raw/flare.json, data/radial_nodes.csv, data/radial_links.csv
+dendro   dendroNetwork   observations=50, variables=4, clustering=hclust(dist(.), method='ave') -> cutree(k=3)
+         files: data/dendro_usarrests.csv
+chord    chordNetwork    groups=4, total_weight=100000
+         files: data/chord_matrix.csv
+
+upstream checksums
+  energy      9c4bd49becc7e895ffe83ed7e37b6dc1da408d3fbcfb6312983abdba6b8c82d2  (downloaded 4074 bytes from https://cdn.jsdelivr.net/gh/christophergandrud/networkD3@master/JSONdata/energy.json)
+  flare       9bb52a7d3a6dd3ce4afae3d2acfff998d1a7fd12cdd170b7f490163a808125d2  (downloaded 11414 bytes from https://cdn.jsdelivr.net/gh/christophergandrud/networkD3@master/JSONdata/flare.json)
+  miserables  5f3354b8ed46c0eed9756208071603945914c59db92df1a19d5e4e1cb30a4248  (downloaded 11876 bytes from https://cdn.jsdelivr.net/gh/christophergandrud/networkD3@master/JSONdata/miserables.json)

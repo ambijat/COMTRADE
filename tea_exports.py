@@ -19,8 +19,8 @@ import os, sys, time, argparse
 from typing import Iterable, List, Optional, Union
 import pandas as pd
 
-# ---- paste your key here if you like (leave "" if using CLI/env) ----
-API_KEY = "***REMOVED_COMTRADE_KEY***"  # e.g., "xxxxxxxxxxxxxxxxxxxxxxxx"
+# Key comes from COMTRADE_API_KEY or secrets/comtrade_primary_key.txt (never hardcode it).
+KEY_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "secrets", "comtrade_primary_key.txt")
 
 # -------- deps --------
 try:
@@ -164,6 +164,9 @@ def main():
 
     os.makedirs(args.outdir, exist_ok=True)
     api_key = os.environ.get("COMTRADE_API_KEY")
+    if not api_key and os.path.exists(KEY_PATH):
+        with open(KEY_PATH) as fh:
+            api_key = fh.read().strip() or None
 
     print("Downloading…")
     df = download_tea_exports(
